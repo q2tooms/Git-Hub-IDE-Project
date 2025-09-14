@@ -7,3 +7,11 @@ Console.Write("What's your name? ");
 string name = Console.ReadLine();
 Console.WriteLine($"Nice to meet you, {name}!");
     }
+
+Console.WriteLIne("Welcome!");
+Console.Write("Will the Bears win today?");
+bool Win
+    = true;
+bool Loss
+    = false;
+Console.WriteLine($"Nice Pick!");
